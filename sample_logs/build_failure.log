@@ -1,0 +1,5 @@
+[INFO] Starting Jenkins build #1
+[INFO] Checking Python environment
+[INFO] Installing dependencies
+[ERROR] ModuleNotFoundError: No module named 'requests'
+[INFO] Build failed
